@@ -22,7 +22,7 @@ candidates by predicted performance on the target you configure.
 flowchart LR
     SMILES["Five databases - Molport, ChEMBL, ZINC, OEDB, CALiSol-23"] --> GEN["Generative model - SELFIES-VAE"]
     DATASET["Your labeled dataset - any target, any cation"] --> FEAT["Featurize + RFE-CV feature select"]
-    FEAT --> PRED["Predictive model - ExtraTrees and XGBoost"]
+    FEAT --> PRED["Predictive model - RBF-SVR and CatBoost"]
     GEN --> LOOP["Inverse-design loop"]
     PRED --> LOOP
     KB["Literature knowledge base - optional"] --> LOOP

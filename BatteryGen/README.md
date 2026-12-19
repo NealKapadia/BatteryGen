@@ -127,8 +127,6 @@ for name in ["__init__.py", "pyproject.toml", "requirements.txt", ".env.example"
              "download_generator.py", "README.md"]:
     shutil.copy2(sup / name, dst / name)
 shutil.copy2(wf / "run_design.py", dst / "run_design.py")
-if Path("LICENSE").exists():
-    shutil.copy2("LICENSE", dst / "LICENSE")
 
 # The AHTech dataset, where the pipeline looks for it by default.
 s1 = Path("Moler") / "Predictive model" / "s1.csv"

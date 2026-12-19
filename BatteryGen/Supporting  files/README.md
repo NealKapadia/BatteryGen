@@ -114,7 +114,6 @@ Pretrained weights, the model card, and full evaluation details:
 13. [Project layout](#13-project-layout)
 14. [Command reference](#14-command-reference)
 15. [Troubleshooting](#15-troubleshooting)
-16. [License and attribution](#16-license-and-attribution)
 
 Every step below is shown as `python -m batterygen.<module>`, which works from the folder that
 contains the `batterygen` package and after a `pip install`. Installing also creates equivalent
@@ -650,13 +649,3 @@ Every command supports `--help`.
 - **xTB errors** - confirm xTB is installed and set the `XTB_EXE` environment variable to its
   executable, or build features with `--no-xtb` to skip the physics features.
 - **`--llm` or `--rag` do nothing** - they need API keys in `.env` (Section 12).
-
----
-
-## 16. License and attribution
-
-Both the **code and the model weights** are released under **CC BY-NC 4.0** (Attribution,
-NonCommercial) - see the [LICENSE](LICENSE) file. The weights are derived from the Molport
-"All Stock" catalog, which is itself CC BY-NC 4.0, so the same terms apply: you must credit
-BatteryGen and Molport, and you may not use the project for commercial purposes. See the
-[Hugging Face model card](https://huggingface.co/SuLabUTD/BatteryGen) for details.

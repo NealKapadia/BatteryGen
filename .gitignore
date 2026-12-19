@@ -1,31 +1,37 @@
-# The trained generator weights (about 480 MB) exceed GitHub's file size limit and are
-# hosted on Hugging Face instead: https://huggingface.co/SuLabUTD/BatteryGen
-# Download them with BatteryGen/Supporting  files/download_generator.py
-BatteryGen/Generative model codes/Output checkpoints/best.pt
+# ---------------------------------------------------------------------------
+# Only two kinds of thing are kept out of this repository: secrets, and files
+# too large for GitHub. Example outputs ARE committed on purpose, so that the
+# results of each step can be inspected without running anything.
+# ---------------------------------------------------------------------------
+
+# Trained generator weights (best.pt, about 480 MB) exceed GitHub's 100 MB file
+# limit. They are hosted on Hugging Face instead:
+#   https://huggingface.co/SuLabUTD/BatteryGen
+# Download them with "BatteryGen/Supporting  files/download_generator.py".
 *.pt
 *.pth
+*.ckpt
 
-# The package assembled by the script in BatteryGen/README.md, and anything it writes.
+# Secrets. Never commit a real .env; .env.example is the template to copy.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# The runnable package assembled by the script in BatteryGen/README.md, which is
+# only a copy of files already tracked here.
 /batterygen/
 /assemble.py
-batterygen_artifacts/
-candidates*.csv
-top_20_generated_molecules.xlsx
-saved_models/
-visualizations/
+
+# Scratch written by xTB and the pipelines while they run.
 dft_tmp/
 generative_dft_tmp/
 xtbrestart
 xtbtopo.mol
 wbo
 charges
-
-# Secrets. Never commit a real .env; .env.example is the template.
-.env
-.env.*
-!.env.example
-*.key
-*.pem
+*.log
 
 # Python
 __pycache__/

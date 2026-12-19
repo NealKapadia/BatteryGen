@@ -42,7 +42,6 @@ flowchart LR
 5. [Running the BatteryGen AI workflow](#5-running-the-batterygen-ai-workflow)
 6. [Paper results and where they come from](#6-paper-results-and-where-they-come-from)
 7. [Data](#7-data)
-8. [License and citation](#8-license-and-citation)
 
 ---
 
@@ -51,7 +50,6 @@ flowchart LR
 ```
 .
 ├── README.md                         this file
-├── LICENSE
 ├── Moler/                            first workflow (MoLeR + XGBoost)
 │   ├── README.md                     step-by-step guide for this folder
 │   ├── Moler pipeline workflow.ipynb notebook that runs steps 1-3
@@ -145,19 +143,8 @@ Electrochemical measurements (Figs. 2B-D, 5C-H) are experimental and are not pro
 
 - `Moler/Predictive model/s1.csv` is the AHTech high-throughput CE dataset (572 measurements,
   180 additives). It was published with the original study in *Science Advances*
-  ([10.1126/sciadv.adu4391](https://doi.org/10.1126/sciadv.adu4391)); please cite that work
-  if you use it.
+  ([10.1126/sciadv.adu4391](https://doi.org/10.1126/sciadv.adu4391)).
 - The BatteryGen generator was trained on 7,116,053 molecules from Molport "All Stock",
   ChEMBL-37, ZINC, OEDB and CALiSol-23. The raw corpus is not redistributed here; the trained
   weights are on [Hugging Face](https://huggingface.co/SuLabUTD/BatteryGen).
 - `best.pt` (about 480 MB) is too large for GitHub and is downloaded from Hugging Face.
-
-## 8. License and citation
-
-The code and model weights are released under **CC BY-NC 4.0** (see [LICENSE](LICENSE)). The
-BatteryGen weights derive from the Molport catalog, which is itself CC BY-NC 4.0. MoLeR is
-Microsoft's [molecule-generation](https://github.com/microsoft/molecule-generation) project
-and keeps its own license.
-
-If you use this code, please cite the paper above. Correspondence: Laisuo Su
-(Laisuo.Su@UTDallas.edu).

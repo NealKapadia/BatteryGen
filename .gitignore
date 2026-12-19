@@ -1,66 +1,46 @@
-# ---------------------------------------------------------------------------
-# Secrets — NEVER commit. Real Azure keys live in .env; share .env.example only.
-# ---------------------------------------------------------------------------
+# The trained generator weights (about 480 MB) exceed GitHub's file size limit and are
+# hosted on Hugging Face instead: https://huggingface.co/SuLabUTD/BatteryGen
+# Download them with BatteryGen/Supporting  files/download_generator.py
+BatteryGen/Generative model codes/Output checkpoints/best.pt
+*.pt
+*.pth
+
+# The package assembled by the script in BatteryGen/README.md, and anything it writes.
+/batterygen/
+/assemble.py
+batterygen_artifacts/
+candidates*.csv
+top_20_generated_molecules.xlsx
+saved_models/
+visualizations/
+dft_tmp/
+generative_dft_tmp/
+xtbrestart
+xtbtopo.mol
+wbo
+charges
+
+# Secrets. Never commit a real .env; .env.example is the template.
 .env
 .env.*
 !.env.example
 *.key
 *.pem
 
-# ---------------------------------------------------------------------------
-# Model weights & artifacts — host on Hugging Face, not git (>100 MB each).
-# ---------------------------------------------------------------------------
-artifacts/
-../batterygen_artifacts/
-batterygen_artifacts/
-*.pt
-*.pth
-*.ckpt
-*.pkl
-*.npy
-*.bloom
-*.sqlite
-
-# ---------------------------------------------------------------------------
-# Raw datasets — huge, licensed; never ship.
-# ---------------------------------------------------------------------------
-*.sdf
-*.sdf.gz
-*.smi
-*.smi.gz
-*.csv
-*.tsv
-SMILES/
-ce/
-kb/
-
-# ---------------------------------------------------------------------------
-# Internal / local-only docs (kept on this machine, not published)
-# ---------------------------------------------------------------------------
-handoff.md
-
-# ---------------------------------------------------------------------------
 # Python
-# ---------------------------------------------------------------------------
 __pycache__/
 *.py[cod]
 *.egg-info/
-.eggs/
 build/
 dist/
 .pytest_cache/
+.ipynb_checkpoints/
 .venv/
 venv/
 env/
-.ipynb_checkpoints/
 
-# ---------------------------------------------------------------------------
-# Logs / scratch / OS / editor
-# ---------------------------------------------------------------------------
-*.log
-*.tmp
+# OS / editor
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-.claude/

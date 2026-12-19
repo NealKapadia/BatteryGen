@@ -1,0 +1,24 @@
+{
+  "selected_best_model": "XGBoost",
+  "selection_metric": "highest fixed-holdout test R2",
+  "holdout_test_r2": 0.75801488578213,
+  "holdout_test_size": 0.2,
+  "optuna_trials_per_model": 40,
+  "inner_cv_folds": 5,
+  "random_state": 42,
+  "target_column": "CE_aver. (%)",
+  "number_of_training_rows_full": 572,
+  "number_of_input_features_before_pipeline_filtering": 1619,
+  "best_hyperparameters": {
+    "n_estimators": 1100,
+    "max_depth": 8,
+    "learning_rate": 0.047224449802705085,
+    "min_child_weight": 1.1996679025213473,
+    "subsample": 0.7151392314462728,
+    "colsample_bytree": 0.49155413211285376,
+    "reg_alpha": 1.0491591910252657e-05,
+    "reg_lambda": 11.402083304170361
+  },
+  "final_model_file": "final_best_model.joblib",
+  "feature_columns_file": "model_feature_columns.joblib"
+}

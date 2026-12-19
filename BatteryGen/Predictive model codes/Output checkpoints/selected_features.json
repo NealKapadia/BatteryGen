@@ -1,0 +1,18 @@
+{
+  "features": [
+    "MolLogP",
+    "FracCSP3",
+    "NHOH",
+    "MolMR",
+    "xtb_HOMO",
+    "xtb_LUMO",
+    "xtb_gap",
+    "xtb_chi",
+    "xtb_eta",
+    "xtb_omega",
+    "LogMolarRatio"
+  ],
+  "method": "rfe-cv",
+  "cv_r2": 0.16004451364729083,
+  "n_candidates": 27
+}
